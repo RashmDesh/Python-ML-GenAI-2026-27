@@ -1,0 +1,1 @@
+ python -m py_compile demo.py   gives compile file demo.pyc
