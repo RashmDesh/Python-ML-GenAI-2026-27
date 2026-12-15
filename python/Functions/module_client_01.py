@@ -1,0 +1,15 @@
+import Arithmatic
+
+def main():
+    value1=int(input("Enter value1: "))
+    value2=int(input("Enter value2: "))
+
+    Ans=Arithmatic.Addition(value1,value2)
+    print("Addition is :",Ans)
+
+    
+    Ans=Arithmatic.Substraction(value1,value2)
+    print("substraction is :",Ans)
+
+if __name__ =="__main__":
+    main()
